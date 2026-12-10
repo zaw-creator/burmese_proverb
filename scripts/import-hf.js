@@ -24,7 +24,7 @@ console.log("First raw row keys:", Object.keys(rows[0]));
 const hf = rows.map((r) => ({
   id: `hf-${r.id}`,
   text: r.proverb?.original?.trim(),
-  meaning_my: r.meaning?.my?.written ?? r.meaning?.my?.spoken ?? null,
+  meaning_my: r.meaning?.my?.spoken ?? r.meaning?.my?.written ?? null,
   meaning_en: r.meaning?.en ?? null,
   source: "https://huggingface.co/datasets/freococo/myanmar_proverbs_lexicon",
   license: "CC0 1.0",
