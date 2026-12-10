@@ -1,13 +1,21 @@
 {
   "name": "burmese_proverb",
+  "version": "0.1.0",
+  "description": "Burmese (Myanmar) proverbs in your terminal: random, daily, search, JSON output",
   "type": "module",
-  "version": "1.0.0",
-  "main": "index.js",
+  "bin": { "burmese_proverb": "bin/cli.js" },
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "files": ["bin", "src", "data/proverbs.json"],
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node bin/cli.js"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "description": ""
+  "keywords": ["burmese", "myanmar", "proverb", "cli", "terminal", "quotes"],
+  "author": "HAN",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zaw-creator/burmese_proverb.git"
+  },
+  "engines": { "node": ">=20" }
 }
